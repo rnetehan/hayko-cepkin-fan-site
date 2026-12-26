@@ -1,6 +1,6 @@
 # Hayko Cepkin — Fan & Discography Website
 
-A modern, dark-themed, responsive web application dedicated to Turkish rock & alternative metal artist **Hayko Cepkin**, showcasing his discography, song stories, cinema/theatre career, and live concert events.
+A modern, dark-themed, responsive web design dedicated to Turkish rock & alternative metal artist **Hayko Cepkin**, showcasing his discography, song stories, cinema/theatre career, and live concert events.
 
 **Live Demo:** [https://rnetehan.github.io/hayko-cepkin-fan-site/](https://rnetehan.github.io/hayko-cepkin-fan-site/)
 
@@ -9,17 +9,11 @@ A modern, dark-themed, responsive web application dedicated to Turkish rock & al
 ## Features
 
 - **Dark Rock Aesthetic:** Custom CSS variables, radial glow gradients, glassmorphism sticky navigation, and Google Fonts (Bebas Neue & Manrope).
-- **Dynamic Events Feed:** Loads upcoming concert/event data dynamically from events.json with cache-busting fetch.
-- **Discography & Song Stories:** Interactive sections covering albums, track histories, and embedded YouTube previews (youtube-nocookie.com).
+- **Structured Events & Discography:** Clean sections covering albums, track histories, and upcoming concert data (events.json).
 - **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile viewports.
-- **Security-First Headers:** Built-in strict Content Security Policy (CSP) and strict-origin-when-cross-origin referrer policy.
 
 ## Tech Stack
-- HTML5, CSS3 (Grid, Flexbox, Custom Properties), Vanilla JavaScript, JSON
-
-## Run Locally
-Because the site fetches events.json, serve it with any static server (e.g., VS Code Live Server or 
-px serve .), or open the GitHub Pages link above.
+- HTML5, CSS3 (Grid, Flexbox, Custom Properties), JSON
 
 ---
 
