@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hayko Cepkin | Fan Sitesi</title>
+<meta name="description" content="Türk rock müziğinin efsane ismi Hayko Cepkin: albümler, şarkı hikâyeleri, film ve dizi kariyeri, tiyatro sahneleri ve iletişim bilgileri.">
+<meta name="theme-color" content="#0d0d10">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<link rel="icon" type="image/png" href="https://haykocepkin.com.tr/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hayko2.jpg?v=2">
+<style>
+  :root{
+    --bg:#0d0d10;
+    --bg2:#141419;
+    --card:#1a1a21;
+    --line:#2a2a33;
+    --txt:#e8e6e3;
+    --mut:#9a97a3;
+    --acc:#e63946;
+    --acc2:#f4a261;
+    --gold:#f4d35e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--txt);
+    font-family:"Manrope","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+  button{-webkit-tap-highlight-color:transparent}
+  img{max-width:100%;display:block}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 5vw;
+    background:rgba(13,13,16,.85);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .logo{font-weight:800;font-size:1.25rem;letter-spacing:.5px}
+  .logo span{color:var(--acc)}
+  .nav-right{display:flex;align-items:center;gap:18px}
+  .site-logo{height:38px;width:auto;display:block}
+  .nav-contact{
+    font-size:.8rem;font-weight:800;color:#171207;background:var(--gold);
+    padding:8px 16px;border-radius:999px;transition:.25s;white-space:nowrap;
+  }
+  .nav-contact:hover{background:#ffd75e;transform:translateY(-2px)}
+  .nav-links{display:flex;gap:22px;list-style:none;font-size:.9rem}
+  .nav-links a{color:var(--mut);transition:.25s}
+  .nav-links a:hover{color:var(--acc)}
+  .nav-links a.active{color:var(--acc)}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    min-height:100vh;
+    display:flex;align-items:center;
+    padding:110px 5vw 60px;
+    position:relative;
+    background:
+      radial-gradient(ellipse at 75% 30%,rgba(230,57,70,.18),transparent 55%),
+      radial-gradient(ellipse at 15% 80%,rgba(244,162,97,.10),transparent 50%),
+      var(--bg);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;width:100%;max-width:1200px;margin:0 auto;position:relative;z-index:2}
+  @media(max-width:860px){.hero-inner{grid-template-columns:1fr}}
+  .hero-logo{height:clamp(96px,15vw,160px);width:auto;display:block;margin-bottom:8px}
+  .hero .sub{
+    margin-top:18px;font-size:1.15rem;color:var(--mut);max-width:520px;
+  }
+  .hero .meta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .pill{
+    border:1px solid var(--line);border-radius:999px;
+    padding:6px 16px;font-size:.82rem;color:var(--mut);
+    background:rgba(255,255,255,.02);
+  }
+  .hero-cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:13px 26px;border-radius:8px;font-weight:700;font-size:.95rem;
+    transition:.25s;border:1px solid transparent;cursor:pointer;
+  }
+  .btn-primary{background:var(--acc);color:#fff}
+  .btn-primary:hover{background:#c1121f;transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line);color:var(--txt);background:transparent}
+  .btn-ghost:hover{border-color:var(--acc);color:var(--acc)}
+  .hero-photo{
+    position:relative;justify-self:end;
+  }
+  .hero-photo img{
+    width:min(340px,80vw);border-radius:14px;
+    box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line);
+    transform:rotate(2deg);
+  }
+  .hero-photo::after{
+    content:"";position:absolute;inset:-14px -14px auto auto;
+    width:100%;height:100%;border:2px solid var(--acc);border-radius:14px;
+    z-index:-1;opacity:.6;
+  }
+  .scroll-hint{
+    position:absolute;bottom:26px;left:50%;transform:translateX(-50%);
+    color:var(--mut);font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+    animation:bounce 2s infinite;
+  }
+  @keyframes bounce{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:90px 5vw;max-width:1200px;margin:0 auto;scroll-margin-top:70px}
+  .sec-head{text-align:center;margin-bottom:54px}
+  .sec-head .kicker{color:var(--acc);font-size:.8rem;letter-spacing:4px;text-transform:uppercase;font-weight:700}
+  .sec-head h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-top:8px;font-weight:900}
+  .sec-head p{color:var(--mut);margin-top:12px;max-width:640px;margin-left:auto;margin-right:auto}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+  .about-text p{margin-bottom:16px;color:#cfcdd6}
+  .about-text strong{color:var(--gold)}
+  .timeline{margin-top:26px;position:relative;padding-left:26px;border-left:2px solid var(--line)}
+  .tl-item{position:relative;margin-bottom:18px}
+  .tl-item::before{
+    content:"";position:absolute;left:-34px;top:6px;width:12px;height:12px;
+    border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(230,57,70,.15);
+  }
+  .tl-item b{color:var(--gold)}
+  .tl-item span{color:var(--mut);font-size:.92rem}
+  .about-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .about-photos img{
+    border-radius:12px;border:1px solid var(--line);object-fit:cover;height:300px;width:100%;
+    transition:.3s;
+  }
+  .about-photos img:hover{transform:scale(1.03);border-color:var(--acc)}
+  .about-photos img:first-child{grid-row:span 2;height:100%;min-height:300px}
+
+  /* ---------- ALBUMS ---------- */
+  .album-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:26px}
+  .album-card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;transition:.3s;display:flex;flex-direction:column;
+  }
+  .album-card:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  .album-cover{position:relative;aspect-ratio:1;overflow:hidden}
+  .album-cover img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .album-card:hover .album-cover img{transform:scale(1.07)}
+  .album-cover .year{
+    position:absolute;top:12px;left:12px;
+    background:rgba(0,0,0,.75);backdrop-filter:blur(4px);
+    padding:4px 12px;border-radius:999px;font-size:.78rem;font-weight:700;color:var(--gold);
+  }
+  .album-cover .play{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    background:rgba(0,0,0,.35);opacity:0;transition:.3s;
+  }
+  .album-card:hover .play{opacity:1}
+  .play span{
+    width:56px;height:56px;border-radius:50%;background:var(--acc);
+    display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+    box-shadow:0 8px 24px rgba(230,57,70,.5);
+  }
+  .album-body{padding:18px 18px 20px;flex:1;display:flex;flex-direction:column}
+  .album-body h3{font-size:1.05rem;font-weight:800}
+  .album-body .theme{color:var(--mut);font-size:.85rem;margin-top:4px;flex:1}
+  .album-link{
+    margin-top:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:#1db954;color:#000;font-weight:800;font-size:.85rem;
+    padding:10px;border-radius:8px;transition:.25s;
+  }
+  .album-link:hover{background:#1ed760;transform:translateY(-2px)}
+
+  /* ---------- SONG STORIES ---------- */
+  .story-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+  .story-card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:26px;position:relative;overflow:hidden;transition:.3s;
+  }
+  .story-card img{
+    width:100%;height:190px;object-fit:cover;border-radius:10px;
+    border:1px solid var(--line);margin-bottom:18px;
+  }
+  .story-card::before{
+    content:"“";position:absolute;top:-10px;left:14px;
+    font-size:5rem;color:var(--acc);opacity:.18;font-family:Georgia,serif;
+  }
+  .story-card:hover{border-color:var(--acc2);transform:translateY(-4px)}
+  .story-card h3{font-size:1.2rem;margin-bottom:4px}
+  .story-card .from{color:var(--acc2);font-size:.8rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+  .story-card p{color:#cfcdd6;font-size:.94rem;margin-top:10px}
+  .story-card a.sp{
+    display:inline-flex;align-items:center;gap:7px;margin-top:16px;
+    color:#1db954;font-weight:700;font-size:.85rem;
+  }
+  .story-card a.sp:hover{text-decoration:underline}
+
+  /* ---------- SCREEN ---------- */
+  .screen-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+  .screen-grid[hidden]{display:none}
+  .screen-card{
+    background:linear-gradient(160deg,var(--card),#121216);
+    border:1px solid var(--line);border-radius:14px;padding:24px;
+    transition:.3s;position:relative;overflow:hidden;
+  }
+  .screen-card:hover{border-color:var(--acc);transform:translateY(-4px)}
+  .screen-card .tag{
+    display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:1.5px;
+    text-transform:uppercase;padding:4px 12px;border-radius:999px;margin-bottom:12px;
+  }
+  .tag.film{background:rgba(230,57,70,.15);color:var(--acc)}
+  .tag.tv{background:rgba(79,140,255,.15);color:#6ea8ff}
+  .tag.stage{background:rgba(244,211,94,.15);color:var(--gold)}
+  .tag.duet{background:rgba(29,185,84,.15);color:#1db954}
+  .tag.cover{background:rgba(180,120,255,.15);color:#c99aff}
+  .screen-card h3{font-size:1.1rem;margin-bottom:4px}
+  .screen-card .year{color:var(--mut);font-size:.82rem}
+  .screen-card .role{margin-top:10px;font-size:.9rem;color:#cfcdd6}
+  .screen-card .role b{color:var(--gold)}
+  .screen-card .note{margin-top:8px;font-size:.82rem;color:var(--mut);font-style:italic}
+  .screen-card a.more{
+    display:inline-flex;align-items:center;gap:6px;margin-top:14px;
+    font-size:.82rem;font-weight:700;color:var(--acc);
+  }
+  .screen-card a.more:hover{text-decoration:underline}
+
+  /* screen card extras */
+  .subsec{
+    font-size:1.35rem;font-weight:900;margin:44px 0 20px;
+    color:var(--gold);letter-spacing:1px;display:flex;align-items:center;gap:12px;
+  }
+  .subsec::after{content:"";flex:1;height:1px;background:var(--line)}
+  .sc-thumb{
+    position:relative;border-radius:10px;overflow:hidden;
+    border:1px solid var(--line);margin-bottom:14px;aspect-ratio:16/9;background:#000;
+  }
+  .sc-thumb img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:.3s}
+  .screen-card:hover .sc-thumb img{opacity:1;transform:scale(1.04)}
+  .sc-thumb .play-ic{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    background:rgba(0,0,0,.25);transition:.3s;
+  }
+  .sc-thumb .play-ic span{
+    width:48px;height:48px;border-radius:50%;background:rgba(230,57,70,.92);
+    display:flex;align-items:center;justify-content:center;font-size:1rem;color:#fff;
+    box-shadow:0 8px 24px rgba(0,0,0,.5);
+  }
+  .sc-thumb.cc-thumb{aspect-ratio:1/1}
+  .sc-thumb.sc-fallback{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    background:linear-gradient(135deg,#1a1a20,#0d0d10);text-align:center;padding:16px;
+  }
+  .sc-thumb.sc-fallback .fb-tag{
+    font-size:.7rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);
+  }
+  .sc-thumb.sc-fallback strong{font-size:.95rem;color:#e8e6ec;line-height:1.3}
+  .screen-card:hover .sc-thumb .play-ic{background:rgba(0,0,0,.05)}
+  .fbtn{
+    display:inline-flex;align-items:center;gap:7px;margin-top:14px;
+    background:var(--acc);color:#fff;font-weight:800;font-size:.82rem;
+    padding:9px 16px;border-radius:8px;border:none;cursor:pointer;transition:.25s;
+    font-family:inherit;
+  }
+  .fbtn:hover{background:#c1121f;transform:translateY(-2px)}
+  .screen-card .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+  .screen-card a.more{
+    margin-top:0;font-size:.82rem;font-weight:700;color:var(--mut);
+  }
+  .screen-card a.more:hover{color:var(--acc);text-decoration:none}
+
+  /* ---------- EVENTS ---------- */
+  .evt-tabs{display:flex;gap:10px;justify-content:center;margin-bottom:36px;flex-wrap:wrap}
+  .evt-tab{
+    font-family:inherit;font-size:.88rem;font-weight:800;cursor:pointer;
+    padding:11px 24px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--mut);transition:.25s;
+  }
+  .evt-tab:hover{border-color:var(--acc);color:var(--acc)}
+  .evt-tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+  .evt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .evt-card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px;display:flex;gap:18px;align-items:flex-start;transition:.3s;
+  }
+  .evt-card:hover{border-color:var(--acc);transform:translateY(-4px);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+  .evt-date{
+    flex-shrink:0;width:64px;text-align:center;
+    background:linear-gradient(160deg,#1c1216,#121216);
+    border:1px solid rgba(230,57,70,.35);border-radius:12px;padding:10px 6px;
+  }
+  .evt-date .d{font-family:"Bebas Neue",sans-serif;font-size:1.9rem;line-height:1;color:#fff}
+  .evt-date .m{font-size:.68rem;font-weight:800;letter-spacing:1.5px;color:var(--acc);text-transform:uppercase}
+  .evt-date .y{font-size:.68rem;color:var(--mut)}
+  .evt-info{flex:1;min-width:0}
+  .evt-info h3{font-size:1.05rem;font-weight:800}
+  .evt-info .venue{color:var(--mut);font-size:.85rem;margin-top:3px}
+  .evt-info .meta2{color:var(--acc2);font-size:.8rem;font-weight:700;margin-top:6px}
+  .evt-card .fbtn{margin-top:0;flex-shrink:0;align-self:center;font-size:.78rem;padding:9px 14px}
+  .evt-empty{
+    grid-column:1/-1;text-align:center;padding:44px 24px;
+    background:var(--card);border:1px dashed var(--line);border-radius:14px;
+    color:var(--mut);font-size:.95rem;
+  }
+  .evt-empty p{max-width:520px;margin:0 auto}
+  .evt-empty-links{margin-top:16px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+  .evt-empty-links a{color:var(--acc);font-weight:700;font-size:.85rem}
+  .evt-empty-links a:hover{text-decoration:underline}
+  .evt-modal-title{font-family:"Bebas Neue",sans-serif;font-size:1.7rem;letter-spacing:1px;margin-bottom:6px}
+  .evt-modal-sub{color:var(--mut);font-size:.85rem;margin-bottom:20px}
+  .evt-plats{display:flex;flex-direction:column;gap:10px}
+  .evt-plat{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:14px 18px;cursor:pointer;transition:.25s;text-align:left;
+    font-family:inherit;color:var(--txt);
+  }
+  .evt-plat:hover{border-color:var(--acc);background:rgba(230,57,70,.07)}
+  .evt-plat b{font-size:.95rem;color:var(--txt)}
+  .evt-plat span{color:var(--mut);font-size:.78rem}
+  .evt-plat i{font-style:normal;color:var(--acc);font-weight:800;font-size:.8rem;white-space:nowrap}
+
+  /* legend cards */
+  .legend-card{
+    background:linear-gradient(160deg,#1c1216,#121216);
+    border:1px solid rgba(230,57,70,.35);border-radius:16px;overflow:hidden;
+    transition:.3s;position:relative;
+  }
+  .legend-card:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 24px 60px rgba(230,57,70,.18)}
+  .legend-card .sc-thumb{border-radius:0;border:none;border-bottom:1px solid var(--line)}
+  .legend-card .lb{padding:22px 22px 24px}
+  .legend-card .kicker2{color:var(--acc);font-size:.72rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+  .legend-card h3{font-size:1.25rem;margin:6px 0 4px}
+  .legend-card .year{color:var(--mut);font-size:.82rem}
+  .legend-card p{margin-top:10px;font-size:.9rem;color:#cfcdd6}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(5,5,8,.92);
+    display:none;align-items:center;justify-content:center;z-index:300;padding:24px;
+    backdrop-filter:blur(6px);
+  }
+  .modal.open{display:flex}
+  .modal-box{width:min(980px,100%);position:relative}
+  .modal-frame{aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .modal-frame iframe{width:100%;height:100%;border:0}
+  .modal-x{
+    position:absolute;top:-46px;right:0;background:none;border:none;color:#fff;
+    font-size:2rem;cursor:pointer;line-height:1;
+  }
+  .modal-x:hover{color:var(--acc)}
+  .modal-title{
+    color:var(--mut);font-size:.85rem;text-align:center;margin-top:12px;
+  }
+
+  /* ---------- LIGHTBOX ---------- */
+  .lb-box{width:auto;max-width:min(1100px,94vw);position:relative}
+  .lb-img{
+    display:block;max-width:100%;max-height:80vh;object-fit:contain;
+    border-radius:14px;border:1px solid var(--line);
+    box-shadow:0 30px 90px rgba(0,0,0,.65);
+  }
+  .lb-cap{
+    color:var(--mut);font-size:.85rem;text-align:center;margin-top:12px;
+  }
+  .lb-arrow{
+    position:absolute;top:50%;transform:translateY(-50%);z-index:6;
+    width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+    background:rgba(13,13,16,.72);backdrop-filter:blur(6px);color:#fff;
+    font-size:1.6rem;cursor:pointer;display:flex;align-items:center;justify-content:center;
+    transition:.25s;padding:0;
+  }
+  .lb-arrow:hover{background:var(--acc);border-color:var(--acc)}
+  .lb-prev{left:12px}.lb-next{right:12px}
+  @media(max-width:760px){.lb-arrow{width:40px;height:40px;font-size:1.3rem}}
+
+  /* ---------- AWARDS ---------- */
+  .awards-controls{
+    display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;
+    margin:-24px 0 28px;
+  }
+  .award-count{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid rgba(244,211,94,.35);border-radius:999px;
+    padding:8px 16px;background:rgba(244,211,94,.08);
+    color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;
+  }
+  .award-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+  .award-tab{
+    font-family:inherit;font-size:.8rem;font-weight:800;cursor:pointer;
+    padding:9px 16px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--mut);transition:.25s;
+  }
+  .award-tab:hover{border-color:var(--gold);color:var(--gold)}
+  .award-tab.on{background:var(--gold);border-color:var(--gold);color:#171207}
+  .awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .award{
+    display:flex;flex-direction:column;overflow:hidden;cursor:pointer;
+    background:linear-gradient(160deg,var(--card),#121216);
+    border:1px solid var(--line);border-radius:16px;transition:.3s;
+  }
+  .award:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 20px 50px rgba(244,211,94,.12)}
+  .award:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .award[hidden]{display:none}
+  .award-thumb{
+    position:relative;aspect-ratio:16/9;overflow:hidden;background:#050507;
+  }
+  .award-thumb img{
+    width:100%;height:100%;object-fit:cover;object-position:center 30%;
+    opacity:.88;transition:.4s;
+  }
+  .award:hover .award-thumb img{opacity:1;transform:scale(1.05)}
+  .award-thumb::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(13,13,16,.78));
+  }
+  .award-cat{
+    position:absolute;top:12px;left:12px;z-index:2;
+    border:1px solid rgba(244,211,94,.45);border-radius:999px;
+    padding:5px 11px;background:rgba(13,13,16,.72);backdrop-filter:blur(6px);
+    color:var(--gold);font-size:.68rem;font-weight:900;letter-spacing:1px;text-transform:uppercase;
+  }
+  .award-play{
+    position:absolute;right:14px;bottom:14px;z-index:2;
+    width:44px;height:44px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(230,57,70,.94);color:#fff;font-size:.9rem;
+    box-shadow:0 10px 28px rgba(0,0,0,.5);transition:.25s;
+  }
+  .award:hover .award-play{background:var(--acc);transform:scale(1.08)}
+  .award-fallback{
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 50% 35%,rgba(244,211,94,.22),transparent 55%),#141419;
+  }
+  .award-fallback .medal{
+    width:64px;height:64px;border-radius:50%;
+    background:linear-gradient(135deg,var(--gold),#b8860b);
+    display:flex;align-items:center;justify-content:center;font-size:1.7rem;color:#2b1c05;
+    box-shadow:0 10px 30px rgba(244,211,94,.28);
+  }
+  .award-body{display:flex;flex-direction:column;gap:8px;padding:18px;flex:1}
+  .award-year{
+    align-self:flex-start;border-radius:999px;padding:4px 10px;
+    background:rgba(244,162,97,.12);border:1px solid rgba(244,162,97,.3);
+    color:var(--acc2);font-size:.72rem;font-weight:900;letter-spacing:1px;
+  }
+  .award h4{font-size:1.08rem;line-height:1.25}
+  .award .sub{color:var(--acc2);font-size:.82rem;font-weight:800}
+  .award p{color:var(--mut);font-size:.87rem;margin-top:2px}
+  .award-foot{
+    margin-top:auto;padding-top:14px;display:flex;flex-direction:column;gap:10px;
+    border-top:1px solid rgba(255,255,255,.07);
+  }
+  .award-by{color:var(--mut);font-size:.76rem}
+  .award-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .aw-hint{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;font-weight:900;color:var(--gold);letter-spacing:.4px}
+  .award-source{
+    color:var(--acc);font-size:.76rem;font-weight:800;
+    border-bottom:1px solid rgba(230,57,70,.4);transition:.2s;
+  }
+  .award-source:hover{color:#ff6672;border-bottom-color:#ff6672}
+
+  /* ---------- GALLERY ---------- */
+  .gallery{position:relative;margin-top:10px}
+  .g-track{position:relative;height:clamp(300px,52vw,520px);border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;cursor:zoom-in}
+  .g-track img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    opacity:0;transform:scale(1.04);transition:opacity .6s,transform .8s;
+  }
+  .g-track img.on{opacity:1;transform:scale(1)}
+  .g-arrow{
+    position:absolute;top:50%;transform:translateY(-50%);z-index:5;
+    width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+    background:rgba(13,13,16,.72);backdrop-filter:blur(6px);color:#fff;
+    font-size:1.6rem;cursor:pointer;display:flex;align-items:center;justify-content:center;
+    transition:.25s;
+  }
+  .g-arrow:hover{background:var(--acc);border-color:var(--acc)}
+  .g-prev{left:14px}.g-next{right:14px}
+  .g-count{
+    position:absolute;bottom:14px;right:16px;z-index:5;
+    background:rgba(13,13,16,.72);backdrop-filter:blur(6px);
+    padding:5px 14px;border-radius:999px;font-size:.8rem;color:var(--mut);
+    border:1px solid var(--line);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid var(--line);padding:44px 5vw;text-align:center;
+    color:var(--mut);font-size:.85rem;background:var(--bg2);
+  }
+  footer .site-logo{height:52px;width:auto;margin:0 auto 12px}
+  footer a{color:var(--acc)}
+  footer a:hover{text-decoration:underline}
+  .soc-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+  .soc{
+    font-size:.8rem;font-weight:700;color:var(--mut)!important;
+    border:1px solid var(--line);border-radius:999px;padding:7px 16px;
+    transition:.25s;text-decoration:none!important;
+  }
+  .soc:hover{border-color:var(--acc);color:var(--acc)!important;background:rgba(230,57,70,.08)}
+  .disclaimer{max-width:640px;margin:18px auto 0;font-size:.78rem;opacity:.7}
+
+  /* ---------- UI POLISH ---------- */
+  ::selection{background:var(--acc);color:#fff}
+  ::-webkit-scrollbar{width:10px}
+  ::-webkit-scrollbar-track{background:var(--bg)}
+  ::-webkit-scrollbar-thumb{background:#33333d;border-radius:6px}
+  ::-webkit-scrollbar-thumb:hover{background:var(--acc)}
+
+  .font-display{font-family:"Bebas Neue","Oswald",sans-serif;letter-spacing:1px}
+  .hero h1,.sec-head h2,.subsec{font-family:"Bebas Neue","Oswald",sans-serif;letter-spacing:1.5px;font-weight:400}
+  .sec-head h2{font-size:clamp(2.4rem,5vw,3.6rem)}
+
+  /* hero background */
+  .hero{
+    min-height:100vh;
+    min-height:100svh;
+  }
+  .hero-bg{
+    position:absolute;inset:0;overflow:hidden;pointer-events:none;
+  }
+  .hero-bg img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    opacity:0;filter:saturate(.75) contrast(1.15) brightness(.85);
+    animation:hbFade 20s ease-in-out infinite;
+    will-change:opacity,transform;
+  }
+  .hero-bg img.hb-b{animation-delay:10s}
+  @keyframes hbFade{
+    0%{opacity:0;transform:scale(1.08)}
+    8%{opacity:.32}
+    45%{opacity:.32;transform:scale(1.15)}
+    55%{opacity:0;transform:scale(1.16)}
+    100%{opacity:0;transform:scale(1.08)}
+  }
+  .hero-bg::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg,rgba(13,13,16,.62) 0%,rgba(13,13,16,.55) 40%,rgba(13,13,16,.88) 100%),
+      radial-gradient(ellipse at 70% 40%,rgba(230,57,70,.16),transparent 55%),
+      radial-gradient(ellipse at 50% 120%,rgba(0,0,0,.5),transparent 60%);
+  }
+
+  /* equalizer bars */
+  .eq{
+    display:flex;align-items:flex-end;gap:5px;height:44px;margin-top:30px;
+  }
+  .eq span{
+    width:6px;border-radius:3px;background:linear-gradient(180deg,var(--acc),var(--acc2));
+    animation:eqBounce 1s ease-in-out infinite;
+    height:30%;
+  }
+  .eq span:nth-child(1){animation-delay:0s}
+  .eq span:nth-child(2){animation-delay:.15s}
+  .eq span:nth-child(3){animation-delay:.3s}
+  .eq span:nth-child(4){animation-delay:.45s}
+  .eq span:nth-child(5){animation-delay:.6s}
+  .eq span:nth-child(6){animation-delay:.75s}
+  .eq span:nth-child(7){animation-delay:.9s}
+  @keyframes eqBounce{
+    0%,100%{height:20%}
+    50%{height:100%}
+  }
+
+  /* scroll reveal */
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.on{opacity:1;transform:translateY(0)}
+  .reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+  /* card shine on hover */
+  .album-card{position:relative}
+  .album-card::after{
+    content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;
+    background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.06) 48%,transparent 60%);
+    transform:translateX(-100%);transition:transform .6s;
+  }
+  .album-card:hover::after{transform:translateX(100%)}
+
+  .hero-photo img{animation:floaty 6s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:rotate(2deg) translateY(0)}50%{transform:rotate(1deg) translateY(-12px)}}
+
+  .btn{position:relative;overflow:hidden}
+  .btn::before{
+    content:"";position:absolute;inset:0;background:rgba(255,255,255,.14);
+    transform:translateX(-101%);transition:transform .35s;
+  }
+  .btn:hover::before{transform:translateX(0)}
+
+  /* ---------- MOBILE ---------- */
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:8px;
+    padding:8px 12px;color:var(--txt);font-size:1.3rem;cursor:pointer;
+  }
+  @media(max-width:760px){
+    .nav-toggle{display:block}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;gap:0;background:rgba(13,13,16,.97);
+      backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+      padding:10px 5vw 18px;
+    }
+    .nav-links.open{display:flex}
+    .nav-links li{border-bottom:1px solid var(--line)}
+    .nav-links li:last-child{border-bottom:none}
+    .nav-links a{display:block;padding:14px 4px;font-size:1.05rem}
+  }
+  @media(max-width:860px){
+    section{padding:60px 5vw}
+    .hero{padding:90px 5vw 40px;min-height:auto}
+    .hero-bg img{animation-duration:26s}
+    .hero-inner{gap:30px}
+    .hero-photo{justify-self:center}
+    .hero-photo img{width:min(260px,70vw)}
+    .hero-photo::after{display:none}
+    .eq{display:none}
+    .scroll-hint{display:none}
+    .story-grid,.screen-grid{grid-template-columns:1fr}
+    .story-card img{height:180px}
+    .album-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+    .awards{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+    .g-track{height:230px}
+    .g-arrow{width:40px;height:40px;font-size:1.3rem}
+    .modal{padding:12px}
+    .modal-x{top:-38px;font-size:1.7rem}
+    .subsec{font-size:1.15rem}
+    .about-photos img{height:230px;min-height:230px}
+    .about-photos img:first-child{height:100%;min-height:230px}
+    .about-photos{grid-template-columns:1fr 1fr}
+    .hero h1{font-size:clamp(2.4rem,13vw,3.4rem)}
+    .hero .sub{font-size:1rem}
+    .hero-cta .btn{flex:1;justify-content:center;text-align:center}
+    /* mobile perf: static hero bg, no crossfade/float animations */
+    .hero-bg img.hb-b{display:none}
+    .hero-bg img.hb-a{animation:none;opacity:.3;transform:none;will-change:auto}
+    .hero-photo img{animation:none}
+    .g-track img{transition:opacity .3s}
+    .reveal{transition-duration:.45s}
+    .about-photos{display:none}
+  }
+  @media(max-width:420px){
+    .album-grid{grid-template-columns:1fr 1fr}
+    .about-photos{grid-template-columns:1fr}
+    .about-photos img:first-child{grid-row:auto;height:230px;min-height:230px}
+    .evt-card{flex-direction:column}
+    .evt-card .fbtn{align-self:flex-start;margin-top:12px}
+  }
+
+  /* cover toggle */
+  .cover-toggle{
+    display:inline-flex;align-items:center;gap:12px;margin:0 auto 26px;
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:13px 26px;font-family:inherit;font-size:.95rem;font-weight:800;
+    color:var(--txt);cursor:pointer;transition:.25s;
+  }
+  .cover-toggle:hover{border-color:var(--acc);color:var(--acc)}
+  .cover-toggle .arr{display:inline-block;transition:transform .3s;font-size:1.1rem}
+  .cover-toggle.open .arr{transform:rotate(90deg)}
+  .cover-toggle .cnt{color:var(--mut);font-weight:600;font-size:.82rem}
+  .show-all{display:flex;justify-content:center;margin-top:26px}
+  .spbtn{
+    display:inline-flex;align-items:center;gap:7px;
+    background:#1db954;color:#000;font-weight:800;font-size:.82rem;
+    padding:9px 16px;border-radius:8px;transition:.25s;text-decoration:none;
+  }
+  .spbtn:hover{background:#1ed760;transform:translateY(-2px);color:#000}
+
+  /* screen thumb states */
+  .sc-thumb.has-yt{cursor:pointer}
+  .sc-thumb.err img{display:none}
+  .sc-thumb.err .play-ic{display:none}
+  .sc-thumb.err::after{
+    content:attr(data-title);position:absolute;inset:0;
+    display:flex;align-items:center;justify-content:center;
+    padding:20px;text-align:center;color:#e8e6ec;font-weight:800;
+    font-size:.95rem;line-height:1.35;
+    background:linear-gradient(135deg,#1a1a20,#0d0d10);
+  }
+  .sc-thumb:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+  /* touch devices: no laggy hover effects */
+  @media(hover:none){
+    .screen-card:hover .sc-thumb img,
+    .album-card:hover .album-cover img,
+    .story-card:hover img{transform:none}
+    .album-card:hover::after{display:none}
+    .screen-card:hover .sc-thumb .play-ic{background:rgba(0,0,0,.25)}
+  }
+
+  /* reduced motion */
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{
+      animation-duration:.01ms!important;
+      animation-iteration-count:1!important;
+      transition-duration:.01ms!important;
+    }
+  }
+
+  /* ---- Discography ---- */
+  .disc{margin-bottom:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+  .disc summary{cursor:pointer;list-style:none;padding:18px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .disc summary::-webkit-details-marker{display:none}
+  .disc summary .disc-name{font-size:1.05rem;font-weight:700;flex:1;min-width:180px}
+  .disc summary .disc-meta{color:var(--mut);font-size:.82rem}
+  .disc summary .disc-cnt{color:var(--acc);font-size:.8rem;font-weight:600}
+  .disc summary .arr{transition:transform .25s;color:var(--mut)}
+  .disc[open] summary .arr{transform:rotate(90deg)}
+  .disc .tracks{border-top:1px solid var(--line);padding:8px 0}
+  .tr{display:flex;align-items:center;gap:12px;padding:9px 22px;color:var(--txt);text-decoration:none;font-size:.92rem;transition:.15s}
+  .tr:hover{background:rgba(255,255,255,.04);color:var(--acc)}
+  .tr .tr-n{color:var(--mut);font-size:.75rem;width:22px;flex:none;text-align:right}
+  .tr .tr-t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tr .tr-a{color:var(--mut);font-size:.75rem;flex:none;max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tr .tr-ic{flex:none;color:var(--acc);opacity:.7}
+  .tr:hover .tr-ic{opacity:1}
+  .tr-alb{color:var(--acc);font-weight:600}
+  .tr-alb .tr-t{color:var(--acc)}
+  .disc summary .disc-img{width:42px;height:42px;object-fit:cover;border-radius:9px;flex:none}
+  .tr .tr-img{width:30px;height:30px;object-fit:cover;border-radius:6px;flex:none;background:var(--line)}
+  @media(max-width:640px){.tr .tr-img{width:26px;height:26px}}
+  @media(max-width:640px){.tr .tr-a{display:none}.tr{padding:9px 16px}}
+
+</style>
+</head>
+<body>
+<script>history.scrollRestoration='manual';addEventListener('load',()=>scrollTo(0,0))</script>
+
+<nav>
+  <img class="site-logo" src="https://haykocepkin.com.tr/images/logo.png" alt="Hayko Cepkin">
+  <div class="nav-right">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hakkinda">Hakkında</a></li>
+      <li><a href="#albuuml">Albümler</a></li>
+      <li><a href="#dusetler">Şarkılar</a></li>
+      <li><a href="#ekran">Dizi & Film</a></li>
+      <li><a href="#etkinlikler">Etkinlikler</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <a class="nav-contact" href="#iletisim" title="Menajer: Gülçin Kocakır">İletişim</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü">&#9776;</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-bg">
+    <img class="hb-a" src="assets/hayko2.jpg?v=2" alt="" fetchpriority="high">
+    <img class="hb-b" src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/16bb7ede-06b7-4857-8b52-ce6ab3143447_rw_1200.jpg?h=97b957fdd55ddcf3b5e343637c4c7b01" alt="" loading="lazy">
+  </div>
+  <div class="hero-inner">
+    <div>
+      <img class="hero-logo" src="https://haykocepkin.com.tr/images/logo.png" alt="Hayko Cepkin">
+      <p class="sub">Türk rock müziğinin efsane ismi — albümler, sahne ve unutulmaz hikâyeler.</p>
+      <div class="hero-cta">
+        <a class="btn btn-ghost" href="#albuuml">Albümleri Keşfet</a>
+        <a class="btn btn-ghost" href="#iletisim">İletişim</a>
+      </div>
+      <div class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/hayko1.jpg?v=2" alt="Hayko Cepkin">
+    </div>
+  </div>
+  <div class="scroll-hint">Kaydır</div>
+</header>
+
+<section id="hakkinda">
+  <div class="sec-head">
+    <div class="kicker">Biyografi</div>
+    <h2>Hayko Cepkin Kimdir?</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p><strong>Hayko Cepkin</strong>, 11 Mart 1978'de İstanbul'da, baba tarafından Yozgatlı Ermeni bir ailede dünyaya geldi. Özel Getronagan Ermeni Lisesi'ni bitirdikten sonra Mimar Sinan Üniversitesi'nde şan, solfej ve piyano eğitimi aldı; ardından Timur Selçuk Çağdaş Müzik Merkezi ve Akademi İstanbul'da dersler gördü.</p>
+      <p>1997'de klavyeci olarak profesyonel müzik hayatına başladı. Kurban, Öztürk, Ogün Sanlısoy, Aylin Aslım, Koray Candemir, Demir Demirkan ve Murathan Mungan gibi isimlerle çalıştı, bazı albümlerde aranjörlük yaptı.</p>
+      <p>2005'te evinde kaydettiği, söz-müzik-düzenlemesi tamamen kendisine ait ilk solo albümü <strong>Sakin Olmam Lazım</strong> ile EMI etiketiyle sahneye çıktı. O sapsarı saçları ve Ay'a ayak basan rockçı klibiyle kısa sürede geniş bir hayran kitlesi edindi.</p>
+      <p>Hayko, her albümünü tek bir duygusal tema üzerine kurar: <strong>iç dünya, korku, ölüm, aşk</strong>... "Ben bu piyasaya tamamen zıt bir anti-kahraman olarak çıktım" sözüyle tanınır.</p>
+      <div class="timeline">
+        <div class="tl-item"><b>1978</b> — <span>İstanbul'da doğdu</span></div>
+        <div class="tl-item"><b>1997</b> — <span>Profesyonel müzik kariyeri başladı</span></div>
+        <div class="tl-item"><b>2005</b> — <span>Sakin Olmam Lazım ile solo çıkış</span></div>
+        <div class="tl-item"><b>2007–2012</b> — <span>Tanışma Bitti, Sandık, Aşkın Izdırabını</span></div>
+        <div class="tl-item"><b>2016</b> — <span>Beni Büyüten Şarkılar Vol.1</span></div>
+        <div class="tl-item"><b>2022</b> — <span>Jekyll & Hyde müzikalinde başrol</span></div>
+        <div class="tl-item"><b>2025</b> — <span>SİZİ BÜYÜTEN ŞARKILAR (72 parça)</span></div>
+      </div>
+    </div>
+    <div class="about-photos">
+      <img src="assets/hayko1.jpg?v=2" alt="Hayko Cepkin">
+      <img src="assets/hayko2.jpg?v=2" alt="Hayko Cepkin sahnede">
+      <img src="assets/hayko-concert.jpg?v=2" alt="Hayko Cepkin konser">
+    </div>
+  </div>
+</section>
+
+<section id="albuuml" style="background:var(--bg2);max-width:none">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="sec-head">
+      <div class="kicker">Diskografi</div>
+      <h2>Albümler</h2>
+      <p>Her albüm, Hayko'nun o dönemki iç dünyasının bir aynası.</p>
+    </div>
+    <div class="album-grid" id="albumGrid"><!-- JS --></div>
+  </div>
+</section>
+
+<section id="sarkilar">
+  <div class="sec-head">
+    <div class="kicker">Efsane Eserler</div>
+    <h2>Şarkıların Hikâyeleri</h2>
+    <p>Hayko'nun şarkıları çoğu zaman biyografik izler taşır. İşte bazı efsane parçaların hikâyeleri.</p>
+  </div>
+  <div class="story-grid">
+    <div class="story-card">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e4/aa/a9/e4aaa947-1b0f-cff0-f714-4e727faf0068/05099962987752.jpg/600x600bb.jpg" alt="Sandık albüm kapağı" loading="lazy">
+      <div class="from">Sandık · 2010</div>
+      <h3>Gelin Olmuş</h3>
+      <p>İlk duyulduğunda klasik bir ayrılık/aşk parçası gibi algılansa da sanatçının kendi ifadelerine göre 1999'da yazılan bu şarkı, küçük yaşta evlendirilen kız çocuklarının yaşadığı trajediye ve toplumsal utanca odaklanıyor. 2018 Çukurova Rock Festivali'nde "Bu şarkıyı söylemekten utanıyorum" sözüyle alkış aldı.</p>
+      <a class="sp" href="https://open.spotify.com/track/36FiVjkKOIKptnDh76N6gJ" target="_blank" rel="noopener">&#9654; Spotify'da dinle</a>
+    </div>
+    <div class="story-card">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/6f/46/196f465d-4f45-afc6-b1eb-751c852d432c/cover.jpg/600x600bb.jpg" alt="Kabul Olur / Dans Et kapağı" loading="lazy">
+      <div class="from">Kabul Olur / Dans Et · 2019</div>
+      <h3>Dans Et</h3>
+      <p>Bir anne için yazılmış en duygusal şarkılarından biridir. Hayko Cepkin bu parçada, annesinin onun için yaptığı tüm fedakârlıklardan ve kendi yolunda yürürken ona yaşattığı tüm yıpranmalardan dolayı duyduğu derin üzüntüyü ve mahcubiyeti dile getirir. Şarkı, tüm bu kırgınlıkların ve geç kalmış özürlerin ardından anneye yönelik son ve en sade istekle kapanır: <strong>"Dans et."</strong></p>
+      <a class="sp" href="https://open.spotify.com/track/32d2UJY7JVyw96rZFw1g2S" target="_blank" rel="noopener">&#9654; Spotify'da dinle</a>
+    </div>
+    <div class="story-card">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/37/f5/b4/37f5b49d-1a13-9623-cefa-01eb66dd2e4d/00094639784059.jpg/600x600bb.jpg" alt="Tanışma Bitti albüm kapağı" loading="lazy">
+      <div class="from">Tanışma Bitti · 2007</div>
+      <h3>Siren</h3>
+      <p>Tanışma Bitti (2007) albümünde yer alan bu şarkı, sanatçının eşi Aslı Kula'nın trafik kazası haberini aldığı çaresizlik anında ortaya çıkmıştır. 2024 Tüpraş Stadyumu konserinde söylenirken ekranda kaza anının EKG görüntüleri oynatıldı.</p>
+      <a class="sp" href="https://open.spotify.com/track/0kGsuzu0b1ZFK0S3VkFctm" target="_blank" rel="noopener">&#9654; Spotify'da dinle</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <div class="kicker">Kariyer Çapında</div>
+    <h2>Tekliler & İş Birlikleri</h2>
+    <p>Albümler dışında yayımlanan singles ve unutulmaz düetler.</p>
+  </div>
+  <div class="album-grid" id="singleGrid"></div>
+</section>
+
+<section id="dusetler">
+  <div class="sec-head">
+    <div class="kicker">İş Birlikleri</div>
+    <h2>Düetler & Cover'lar</h2>
+    <p>Diğer sanatçılarla yaptığı düetler ve seslendirdiği cover'lar.</p>
+  </div>
+  <div style="text-align:center">
+    <button class="cover-toggle" id="coverToggle"><span class="arr">&#9654;</span> Tüm Düetler & Cover'lar <span class="cnt" id="coverCount"></span></button>
+  </div>
+  <div class="screen-grid" id="coverGrid" hidden></div>
+</section>
+
+
+
+
+
+<section id="ekran" style="background:var(--bg2);max-width:none">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="sec-head">
+      <div class="kicker">Sahne & Ekran</div>
+      <h2>Dizi, Film ve Tiyatro</h2>
+      <p>Müzisyenliğinin yanı sıra kamera önünde de varlık gösteren Hayko Cepkin'in sinema, televizyon ve tiyatro kariyeri. Kapaklara tıklayınca fragman/performans videosu açılır.</p>
+    </div>
+
+    <h3 class="subsec">Filmler</h3>
+    <div class="screen-grid" id="filmGrid"></div>
+    <div class="show-all" id="filmGridMore"></div>
+
+    <h3 class="subsec">Diziler</h3>
+    <div class="screen-grid" id="diziGrid"></div>
+    <div class="show-all" id="diziGridMore"></div>
+
+    <h3 class="subsec">Tiyatro</h3>
+    <div class="screen-grid" id="tiyatroGrid"></div>
+  </div>
+</section>
+
+<section id="efsane">
+  <div class="sec-head">
+    <div class="kicker">Unutulmaz Anlar</div>
+    <h2>Efsane Girişler</h2>
+    <p>Hayko Cepkin'in kariyerine damgasını vuran sahne dışı anlar: gökten inen ses, dolu statlar ve senfoniyle rock.</p>
+  </div>
+  <div class="screen-grid" id="legendGrid"></div>
+</section>
+
+<section id="etkinlikler">
+  <div class="sec-head">
+    <div class="kicker">Küçük Çiftlik'ten Stadyumlara</div>
+    <h2>Etkinlikler</h2>
+    <p>Yaklaşan konser ve tiyatro sahne tarihleri. "Bilet Al" deyince hangi platformdan almak istediğini sorar, seni o etkinliğe götürür.</p>
+  </div>
+  <div class="evt-tabs">
+    <button class="evt-tab on" data-evttab="konser">Konserler</button>
+    <button class="evt-tab" data-evttab="tiyatro">Tiyatro &amp; Sahne</button>
+  </div>
+  <div class="evt-grid" id="evtGrid"></div>
+</section>
+
+<div class="modal" id="evtModal">
+  <div class="modal-box" style="width:min(480px,100%)">
+    <button class="modal-x" onclick="closeEvt()">&times;</button>
+    <div class="evt-modal-title" id="evtTitle"></div>
+    <div class="evt-modal-sub" id="evtSub"></div>
+    <div class="evt-plats" id="evtPlats"></div>
+  </div>
+</div>
+
+<div class="modal" id="ytModal">
+  <div class="modal-box">
+    <button class="modal-x" onclick="closeYt()">&times;</button>
+    <div class="modal-frame" id="ytFrame"></div>
+    <div class="modal-title" id="ytTitle"></div>
+  </div>
+</div>
+
+<div class="modal" id="lightbox">
+  <div class="lb-box">
+    <button class="modal-x" onclick="closeLb()">&times;</button>
+    <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Önceki fotoğraf">&#8249;</button>
+    <button class="lb-arrow lb-next" id="lbNext" aria-label="Sonraki fotoğraf">&#8250;</button>
+    <img class="lb-img" id="lbImg" alt="Hayko Cepkin">
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+</div>
+
+<section id="iletisim">
+  <div class="sec-head">
+    <div class="kicker">İletişim</div>
+    <h2>Menajerlik & İletişim</h2>
+    <p>Hayko Cepkin'e menajeri Gülçin Kocakır üzerinden ulaşabilir, sanatçının Instagram hesabını takip edebilirsiniz.</p>
+  </div>
+  <div class="screen-grid">
+    <div class="screen-card">
+      <span class="tag stage">Menajer</span>
+      <h3>Gülçin Kocakır</h3>
+      <div class="year">Menajerlik & Organizasyon</div>
+      <div class="role">Görüşmeler, etkinlik ve organizasyon için menajerlik iletişimi.</div>
+      <div class="actions">
+        <a class="fbtn" href="mailto:menajer@haykocepkin.com.tr">menajer@haykocepkin.com.tr</a>
+        <a class="more" href="tel:+905369221878">0536 922 18 78</a>
+        <a class="more" href="https://www.instagram.com/kocakirgulcin" target="_blank" rel="noopener">Instagram &rarr;</a>
+      </div>
+    </div>
+    <div class="screen-card">
+      <span class="tag film">Sanatçı</span>
+      <h3>Hayko Cepkin</h3>
+      <div class="year">Instagram</div>
+      <div class="role">Sahne, müzik ve güncel paylaşımlar için sanatçının hesabı.</div>
+      <div class="actions">
+        <a class="fbtn" href="https://www.instagram.com/haykocepkin" target="_blank" rel="noopener">Instagram'da Takip Et</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <div class="kicker">Kare Kare</div>
+    <h2>Galeriden Kareler</h2>
+  </div>
+  <div class="gallery" id="gallery">
+    <div class="g-track" id="gTrack">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/b0ed3c6a-6832-40a8-be77-f13f0132546c_rw_1200.jpg?h=aafab9edc06bd69c2847c58719b17030" alt="STADYUM SHOW — Tüpraş Stadyumu" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/f8ae3c60-5ca2-4f37-870b-460627fe77bc_rw_1200.jpg?h=81bf3d9cc44746511a03bb4614b21c34" alt="STADYUM SHOW — performans" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/c84c9895-dc32-4d59-9368-a5f10135651a_rw_1200.jpg?h=02a2200eb80a5a5f17a164abe7796ad7" alt="STADYUM SHOW — Tüpraş Stadyumu" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/6a417015-6227-4896-b6a3-a220d3044ade_rw_1200.jpg?h=f92700e745dcfba77718b07b00b9a215" alt="STADYUM SHOW — sahnede" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/8ec9ed60-7913-4ffe-8f91-a85f64683fdc_rw_1200.jpg?h=82ca9dd2f64b70c72a58850de59663b2" alt="STADYUM SHOW — Tüpraş Stadyumu" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/1642cc8a-1a74-4f3a-9aa8-29b955f40895_rw_1200.jpg?h=fab758158963ca8070cb2fba7be7cb0e" alt="STADYUM SHOW — performans" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/ae763028-a3eb-4195-b342-dcbf34c8a4db_rw_1200.jpg?h=58750dccabe6b807340660136dc10d6d" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/304d7ee4-0be6-411a-ba8b-b6b242845a1b_rw_1200.jpg?h=43ad56faa51f7072c576d2ae2f20f16f" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/a5b712e6-9e8a-43e0-a88e-994f44ffd61b_rw_1200.jpg?h=de754411fe1e2438130011f948e4f0ab" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/7a01ff50-437f-4d26-aa59-c8e442ecb81d_rw_1200.jpg?h=9fbb545380dd320f7c611bf70e50c8a6" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/36e389bc-0959-4ff4-ab02-69b8ed7aaa8a_rw_1200.jpg?h=2db0f0eb8f7c7b75a2e9e9661372f98f" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/116a30a9-4854-4365-9b25-f702645bca7f_rw_1200.jpg?h=8918ae408010c374c184eb38c3beef24" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/a7452957-dd39-4b37-af9d-bd85aa832112_rw_1200.jpg?h=8007a6dfa02f8912363288696f049952" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/c3b0968a-4d08-4d3c-b29a-a202730cbcf4_rw_1200.jpg?h=5ec0576fe7a5c401c2c2a2192250b0c1" alt="An Epic Symphony — Cermodern, Ankara 2025" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/39d1f7ff-a80b-401f-b9e1-22e7d0b9759b_rw_1200.jpg?h=371378e387d965f11ef57c0744d5519a" alt="ODTÜ Devrim Stadyumu — Ankara 2022" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/b96a9e18-079a-490f-9280-3defca4a4a73_rw_1200.jpg?h=bd94514fd6dcc7f24f07d69d597198e4" alt="ODTÜ Devrim Stadyumu — Ankara 2022" loading="lazy">
+      <img src="https://cdn.myportfolio.com/81f05900-9d65-4ca4-bdca-c5b81e9e4cab/6c89ffad-4b09-4213-a02a-b5ff5ae739c0_rw_1200.jpg?h=12a2ea5e6c672eecfa6d4cea43220078" alt="Kent Park — Eskişehir 2025" loading="lazy">
+    </div>
+    <button class="g-arrow g-prev" id="gPrev" aria-label="Önceki resim">&#8249;</button>
+    <button class="g-arrow g-next" id="gNext" aria-label="Sonraki resim">&#8250;</button>
+    <div class="g-count" id="gCount"></div>
+  </div>
+</section>
+
+<footer>
+  <img class="site-logo" src="https://haykocepkin.com.tr/images/logo.png" alt="Hayko Cepkin">
+  <p>Hayko Cepkin'i sevenler için hazırlanmış bağımsız bir tanıtım sayfasıdır.</p>
+  <p style="margin-top:8px">
+    <a href="https://haykocepkin.com.tr" target="_blank" rel="noopener">Web Sitesi</a> ·
+    <a href="https://open.spotify.com/artist/3hzijSzD6IwOV4SY2SiWQp" target="_blank" rel="noopener">Spotify</a> ·
+    <a href="https://www.youtube.com/channel/UC_T29w84BVydOrF1TWiiRtA" target="_blank" rel="noopener">YouTube</a>
+  </p>
+  <p class="soc-row">
+    <a class="soc" href="https://www.instagram.com/haykocepkin" target="_blank" rel="noopener">Instagram</a>
+    <a class="soc" href="https://www.facebook.com/haykocepkin" target="_blank" rel="noopener">Facebook</a>
+    <a class="soc" href="https://x.com/haykocpqn" target="_blank" rel="noopener">X</a>
+    <a class="soc" href="https://www.instagram.com/kocakirgulcin" target="_blank" rel="noopener">Menajer: Gülçin Kocakır</a>
+    <a class="soc" href="mailto:menajer@haykocepkin.com.tr">menajer@haykocepkin.com.tr</a>
+    <a class="soc" href="tel:+905369221878">0536 922 18 78</a>
+  </p>
+  <p class="disclaimer">Bu site bir hayran projesidir; içerik bilgilendirme amaçlıdır. Albüm ve şarkı bağlantıları Spotify'a, yapım bağlantıları IMDb'ye yönlendirir.</p>
+</footer>
+
+<script>
+const albums = [
+  {
+    title:"Sakin Olmam Lazım", year:"2005", tag:"İLK ALBÜM",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/c1/9a/a0c19acb-eca4-15f2-92e1-88798719e2df/00094635851250.jpg/600x600bb.jpg",
+    theme:"Hayko'nun iç dünyası — kendiyle ilgili ilk solo çalışması. 'Yarası Saklı', 'Fırtınam', 'Görmüyorsun' ve 'Son Kez' ile Türk rock'ına damga vurdu.",
+    link:"https://open.spotify.com/album/2IuZm1elKdLG903ZjnD15Z"
+  },
+  {
+    title:"Tanışma Bitti", year:"2007", tag:"KORKU",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/37/f5/b4/37f5b49d-1a13-9623-cefa-01eb66dd2e4d/00094639784059.jpg/600x600bb.jpg",
+    theme:"Ana tema: korku. 'Yalnız Kalsın', 'Ölüyorum', 'Kaos' — Hayko gerçek yüzünü göstermeye başladı. Daha sert, daha karanlık bir yapı.",
+    link:"https://open.spotify.com/album/3M2ZvUUgry330fwhb66N8z"
+  },
+  {
+    title:"Sandık", year:"2010", tag:"ÖLÜM",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e4/aa/a9/e4aaa947-1b0f-cff0-f714-4e727faf0068/05099962987752.jpg/600x600bb.jpg",
+    theme:"Ana tema: ölüm, kaçınılmaz gerçek. 'Sandığım Hazır', 'Sahibi Yok', 'Açtırdınız Kutuyu' — Hayko'nun en derin ve en karanlık albümü.",
+    link:"https://open.spotify.com/album/4e4RrbiSdAY3FbUDy2uHK2"
+  },
+  {
+    title:"Aşkın Izdırabını...", year:"2012", tag:"AŞK",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/35/1a/1b/351a1ba0-87f1-cf9c-592e-de58827788e4/05099972190258.jpg/600x600bb.jpg",
+    theme:"Ana tema: aşk. 'Şımarık', 'Paranoya', 'Platonik', 'Aşk Kitabı' — romantizmi sert bir dille işleyen en duygusal albümü.",
+    link:"https://open.spotify.com/album/1yuMIfQ0pP04yhWRKwEYlF"
+  },
+  {
+    title:"Beni Büyüten Şarkılar Vol.1", year:"2016", tag:"YORUM ALBÜMÜ",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/5e/20/175e206b-319c-904d-0427-8693b8dbd18b/cover.jpg/600x600bb.jpg",
+    theme:"Çocukluğunda dinlediği şarkıları kendi tarzıyla yeniden yorumladı. 'Çok Yorgunum', 'Ağla Sevdam', 'Issızlığın Ortasında' — nostaljiyi rock'a çevirdi.",
+    link:"https://open.spotify.com/album/3IxGisNuNwJjswSx6Tdkkp"
+  },
+  {
+    title:"Kabul Olur / Dans Et", year:"2019", tag:"EP",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/6f/46/196f465d-4f45-afc6-b1eb-751c852d432c/cover.jpg/600x600bb.jpg",
+    theme:"Dört parçalık EP. 'Kabul Olur' ve 'Dans Et' ile müzikalden sinemaya uzanan yeni döneminin başlangıcı.",
+    link:"https://open.spotify.com/album/6rEOzqABr6XLt935upitKB"
+  },
+  {
+    title:"Karantina Günlüğü", year:"2020", tag:"BURAK MALÇOK İLE",
+    img:"https://cdn-images.dzcdn.net/images/cover/c31e987f587ea11c03d426590ed1689c/1000x1000-000000-80-0-0.jpg",
+    theme:"Pandemi günlüğü: Burak Malçok ile online kaydedilen 22 parça. 'Tutacağım Ellerini', 'Hayvaaağ1n' — durgun günlerin enerjik müziği.",
+    link:"https://open.spotify.com/album/7nZjTEugHd3pBazK9mok3p"
+  },
+  {
+    title:"Hayvaaağ1n", year:"2020", tag:"SINGLE",
+    img:"https://cdn-images.dzcdn.net/images/cover/992babda67998f0d3c859d9b0c10c7a8/1000x1000-000000-80-0-0.jpg",
+    theme:"Pandemi günlerinde yayımlanan enerjik solo single. 'Karantina Günlüğü' döneminin en çok dinlenen parçalarından.",
+    link:"https://open.spotify.com/album/66K4WrjxoXgYlFrPmmTD2P"
+  },
+  {
+    title:"SİZİ BÜYÜTEN ŞARKILAR", year:"2025", tag:"CANLI KAYIT",
+    img:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/eb/92/90eb9243-2e9e-5736-1435-b52424f7be17/cover.jpg/600x600bb.jpg",
+    theme:"72 parça! Kariyerinin en büyük canlı stadyum performansının kaydı. 'Fırtınam', 'Paranoya', 'Kaos' — tüm klasikler sahnede.",
+    link:"https://open.spotify.com/album/4rUjMzKA9TbbZX38g6zYO5"
+  }
+];
+
+const films = [
+  {title:"Çocuk", year:"2008", tag:"film", role:"<b>İsfendiyar</b> — TV patronu",
+   note:"Onur Ünlü'nün fantastik çocuk filmi; filmin müzikleri de Hayko'ya ait. Sinemadaki en çok konuşulan rolü.",
+   yt:"ZhGUQrpn9b0", link:"https://www.imdb.com/title/tt1149611/", linkLabel:"IMDb sayfası →"},
+  {title:"Düğüm Salonu", year:"2018", tag:"film", role:"Oyuncu",
+   note:"Hakan Algül'ün gişe rekortmeni komedisi. Filmin müziği 'Nikah Masası'nı da besteledi.",
+   yt:"X04-Vxl3hKw", link:"https://www.imdb.com/find/?q=Dugum+Salonu+2018+film", linkLabel:"IMDb'de ara →"},
+  {title:"Aşkın Saati: 19.03", year:"2023", tag:"film", role:"Oyuncu",
+   note:"Hasan Gümet'in komedisi; TV+ ve Prime Video'da. 'Türkiye'nin ilk 8K filmi' sloganıyla çıktı.",
+   yt:"wp7sqQC-lHM", link:"https://www.imdb.com/find/?q=Askin+Saati+19.03+film", linkLabel:"IMDb'de ara →"},
+  {title:"Balans ve Manevra", year:"2005", tag:"film", role:"<b>Gitarist</b>",
+   note:"Teoman'ın yönettiği ve başrolde oynadığı dram; Hayko sinemadaki ilk deneyimiyle gitarist karakterini canlandırdı.",
+   yt:"rdlSO4uU4ns", link:"https://www.imdb.com/title/tt0441117/", linkLabel:"IMDb sayfası →"}
+];
+
+const diziler = [
+  {title:"Acayip Hikayeler", year:"2012 · Star TV", tag:"tv", role:"<b>Anlatıcı</b>",
+   note:"Galip Tekin'in çizgi öykülerinden uyarlanan fantastik dizi. Her bölüm farklı hikâye ve farklı kadro; 11 bölümle sezon finali yaptı.",
+   yt:"xyoE-FBNUcA", link:"https://www.startv.com.tr/dizi/acayip-hikayeler", linkLabel:"Star TV sayfası →"},
+  {title:"Kardeş Payı", year:"2014–2015 · Star TV", tag:"tv", role:"Konuk Oyuncu",
+   note:"Ahmet Kural ve Murat Cemcir'li efsane komedi. 2 sezon, 35 bölüm — Türk televizyonunun en sevilen yapımlarından.",
+   yt:"7sChbrUk7LU", link:"https://www.imdb.com/find/?q=Kardes+Payi+2014+dizi", linkLabel:"IMDb'de ara →"},
+  {title:"Güldür Güldür Show", year:"2016 & 2025 · Show TV", tag:"tv", role:"'Kendisi' (111, 172. bölümler) · <b>Kont Drakula</b> (400. bölüm)",
+   note:"BKM'nin efsane skeç şovu. 111. ve 172. bölümlerde konuk oldu; 2025'te 400. bölümdeki 'Yalayut İsmail - Vampir' skeçinde Kont Drakula'yı canlandırdı ve canlı performans yaptı.",
+   yt:"0Epq8POVJIU", link:"https://www.imdb.com/find/?q=Guldur+Guldur+Show", linkLabel:"IMDb'de ara →"},
+  {title:"Arkadaşım Hoşgeldin", year:"2013–2015 · Kanal D", tag:"tv", role:"<b>Konuk — 5. bölüm</b>",
+   note:"Tolga Çevik ve Ezgi Mola'nın doğaçlama skeç programı (Komedi Dükkanı'nın devamı). 30 Ocak 2014'teki bölümde uzayda karşılaşıyorlar — 'Hayko Dünya'yı havaya uçurmak istiyor' skeçi.",
+   yt:"ntl9R436pFg", link:"https://www.imdb.com/find/?q=Arkadasim+Hosgeldin+dizi", linkLabel:"IMDb'de ara →"},
+  {title:"Komedi Dükkanı", year:"2008–2011 · Kanal D", tag:"tv", role:"Konuk Oyuncu",
+   note:"BKM skeç programı; Arkadaşım Hoşgeldin'in öncüsü.",
+   yt:"hj1qfro8jYI", link:"https://www.imdb.com/find/?q=Komedi+Dukkani", linkLabel:"IMDb'de ara →"},
+  {title:"Gecekondu", year:"2010–2011 · Star TV", tag:"tv", role:"Konuk",
+   yt:"zvln8rpTVVk",
+   note:"Star TV'nin Durul Bazan sunuculu komedi talk show'u; Hayko Cepkin konuk olarak yer aldı.",
+   link:"https://www.imdb.com/title/tt10345978/", linkLabel:"IMDb sayfası →"},
+  {title:"Rimolar ve Zimolar: Kasabada Barış", year:"2014", tag:"tv", role:"Oyuncu",
+   note:"Çizgi karakterlerin hayat verdiği fantastik komedi; uluslararası festivallerde de gösterildi.",
+   yt:"joUSjQ7D3GA", link:"https://www.imdb.com/find/?q=Rimolar+ve+Zimolar+Kasabada+Baris", linkLabel:"IMDb'de ara →"}
+];
+
+const tiyatro = [
+  {title:"Jekyll & Hyde", year:"2026– · Yenilenen prodüksiyon", tag:"tiyatro", role:"<b>Henry Jekyll / Edward Hyde</b>",
+   note:"Frank Wildhorn'ın Broadway müzikali. Yenilenen kadrosuyla 6 Mart 2026'da Lütfi Kırdar'da prömiyer yaptı; Zorlu PSM ve Ankara temsilleri devam ediyor.",
+   yt:"vxnXX0cdCWs", link:"https://www.zorlupsm.com/etkinlikler/jekyll-hyde", linkLabel:"Zorlu PSM sayfası →"},
+  {title:"Dracula", year:"2024", tag:"tiyatro", role:"<b>Van Helsing</b>",
+   note:"Tiyatro sahnesinde Gotik bir karaktere hayat verdi.",
+   yt:"7rEfFfbqj2M", link:"https://bkmonline.net/tr/etkinlikler/drakula", linkLabel:"BKM sayfası →"}
+];
+
+const legends = [
+  {kicker:"2 Eylül 2018", title:"Zeytinli'ye Paraşütle İniş", sub:"5. Zeytinli Rock Festivali",
+   note:"8 senelik paraşütçü Hayko, Türk Hava Kurumu temsilcisi olarak uçaktan atlayıp 'hedef atlayış'la sahnenin yanına indi. 'Bin metreden atladı, bir metrede patladı' başlığıyla efsaneleşti.",
+   yt:"Qprl7xnLNGU"},
+  {kicker:"26 Mayıs 2024", title:"STADYUM SHOW", sub:"Tüpraş Stadyumu · ~40.000 seyirci",
+   note:"3-3.5 saat, 32-33 şarkılık 'ansiklopedik' konser. İlk albümden hitlere tüm kariyer tek gecede. Tam kayıt, YouTube kanalındaki 'STADYUM SHOW' oynatma listesinde.",
+   yt:"2hBQtie1Vho",
+   playlist:"https://www.youtube.com/playlist?list=PL10a3fqK2uxkU-jNmmPhVZEH_UtPUPwoe"},
+  {kicker:"Ekim 2022 · Turkcell Platinum Sound Flight Symphony", title:"An Epic Symphony", sub:"Lütfi Kırdar Congress Center · Night Flight Symphony Orchestra",
+   note:"Şef Turhan Yükseler, aranjör Sabri Tuluğ Tırpan. Hayko'nun şarkıları tam orkestra aranjmanlarıyla seslendirildi. 23 parçalık konser kaydı YouTube kanalında.",
+   yt:"1lPD8mqajW0",
+   playlist:"https://www.youtube.com/playlist?list=PL10a3fqK2uxlyD8BT7Fot4hU5rdqO_TAq"}
+];
+
+const singles = [
+  {title:"Azad", year:"2018", with:"Cenk Durmazel ile",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4f/9c/df/4f9cdf4a-46ce-f2bc-4f7f-538a94b56bb1/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/5ki2LND0pDYpp3GXGS7NOy"},
+  {title:"Tutacağım Ellerini", year:"2020", with:"Cem Adrian & Halil Sezai ile",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/50/7b/db507b71-d472-154a-b46f-f9682b084cd8/886449294015.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/2S02S7LNofalg9FaXhPXyr"},
+  {title:"Destina", year:"2022", with:"Yeni Türkü Zamansız",
+   img:"https://cdn-images.dzcdn.net/images/cover/c79f83bcde84328cd883a4423b021b5b/1000x1000-000000-80-0-0.jpg",
+   link:"https://open.spotify.com/album/3uvzvgfdjfIfut8WSIodyI"},
+  {title:"Beşiktaşım Geliyor", year:"2017", with:"Tribün şarkısı",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/d3/3d/93/d33d9321-32a1-2d43-323b-aee73e554474/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/5EJheIk02wKFW5Robs06cj"},
+  {title:"Bütün Kabahat Gecede", year:"2025", with:"Salih Korkut Peker ile",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/ea/c4/20eac488-c3a5-19c4-2428-ce3519381fb6/199350805424.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/524L1bufOwqunSISj6VVQX"},
+  {title:"Olurmuolur", year:"2014", with:"Tekli",
+   img:"https://i.scdn.co/image/9a633b5df34d541c653815a39c459261f95c0ec1",
+   link:"https://open.spotify.com/album/4bNx1L3fzCBDgfMbCCd0Ic"}
+];
+
+const singlesGrid = document.getElementById('singleGrid');
+singles.forEach(s=>{
+  singlesGrid.insertAdjacentHTML('beforeend', `
+    <a class="album-card" href="${s.link||'https://open.spotify.com/search/'+s.q}" target="_blank" rel="noopener" title="Spotify'da dinle">
+      <div class="album-cover">
+        <img src="${s.img}" alt="${s.title}" loading="lazy" decoding="async">
+        <span class="year">${s.year}</span>
+        <div class="play"><span>&#9654;</span></div>
+      </div>
+      <div class="album-body">
+        <h3>${s.title}</h3>
+        <div class="theme">${s.with}</div>
+      </div>
+    </a>`);
+});
+
+
+
+const albumGrid = document.getElementById('albumGrid');
+albums.forEach(a=>{
+  const imgHtml = a.img
+    ? `<img src="${a.img}" alt="${a.title}" loading="lazy">`
+    : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#2a1a1e,#1a1a21);font-size:3rem">♪</div>`;
+  albumGrid.insertAdjacentHTML('beforeend', `
+    <a class="album-card" href="${a.link||('https://open.spotify.com/search/'+(a.q||encodeURIComponent(a.title+' Hayko Cepkin')))}" target="_blank" rel="noopener" title="Spotify'da dinle">
+      <div class="album-cover">
+        ${imgHtml}
+        <span class="year">${a.year}</span>
+        <div class="play"><span>&#9654;</span></div>
+      </div>
+      <div class="album-body">
+        <h3>${a.title}</h3>
+      </div>
+    </a>`);
+});
+
+const ytThumb = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+
+function screenCardHTML(s){
+  const src = s.img || (s.yt ? ytThumb(s.yt) : '');
+  const ytAttr = s.yt ? ` data-yt="${s.yt}" tabindex="0" role="button"` : '';
+  const thumb = src
+    ? `<div class="sc-thumb${s.yt?' has-yt':''}" data-title="${s.title}"${ytAttr}><img src="${src}" alt="${s.title}" loading="lazy" decoding="async" onerror="this.closest('.sc-thumb').classList.add('err')">${s.yt?'<div class="play-ic"><span>&#9654;</span></div>':''}</div>`
+    : `<div class="sc-thumb sc-fallback"><span class="fb-tag">${s.tag}</span><strong>${s.title}</strong></div>`;
+  return `
+    <div class="screen-card">
+      <span class="tag ${s.tag}">${s.tag}</span>
+      ${thumb}
+      <h3>${s.title}</h3>
+      <div class="year">${s.year}</div>
+      <div class="role">${s.role}</div>
+      <div class="actions">
+        ${s.yt?`<button class="fbtn" data-yt="${s.yt}" data-title="${s.title}">&#9654; İzle</button>`:''}
+        <a class="more" href="${s.link}" target="_blank" rel="noopener">${s.linkLabel||'Detay &rarr;'}</a>
+      </div>
+    </div>`;
+}
+
+const SCREEN_LIMITS = {filmGrid:4, diziGrid:6, tiyatroGrid:6};
+const screenExpanded = {};
+
+function renderScreenGrid(id, arr){
+  const g = document.getElementById(id);
+  const limit = SCREEN_LIMITS[id] ?? arr.length;
+  const expanded = !!screenExpanded[id];
+  const shown = expanded ? arr : arr.slice(0, limit);
+  g.innerHTML = shown.map(screenCardHTML).join('');
+  const more = document.getElementById(id + 'More');
+  if(more){
+    if(arr.length > limit){
+      more.innerHTML = `<button class="cover-toggle${expanded ? ' open' : ''}" type="button"><span class="arr">&#9654;</span> ${expanded ? 'Daha az göster' : 'Tümünü göster'} <span class="cnt">${arr.length}</span></button>`;
+      more.querySelector('button').addEventListener('click', ()=>{
+        screenExpanded[id] = !expanded;
+        renderScreenGrid(id, arr);
+        observeReveals();
+      });
+    } else {
+      more.innerHTML = '';
+    }
+  }
+}
+
+[['filmGrid',films],['diziGrid',diziler],['tiyatroGrid',tiyatro]].forEach(([id,arr])=>renderScreenGrid(id, arr));
+
+const legendGrid = document.getElementById('legendGrid');
+legends.forEach(l=>{
+  legendGrid.insertAdjacentHTML('beforeend', `
+    <div class="legend-card">
+      <div class="sc-thumb has-yt" data-yt="${l.yt}" data-title="${l.title}" tabindex="0" role="button">
+        <img src="${ytThumb(l.yt)}" alt="${l.title}" loading="lazy" decoding="async" onerror="this.closest('.sc-thumb').classList.add('err')">
+        <div class="play-ic"><span>&#9654;</span></div>
+      </div>
+      <div class="lb">
+        <div class="kicker2">${l.kicker} · ${l.sub}</div>
+        <h3>${l.title}</h3>
+        <p>${l.note}</p>
+        <div class="actions" style="margin-top:14px">
+          <button class="fbtn" data-yt="${l.yt}" data-title="${l.title}">&#9654; İzle</button>
+          ${l.playlist?`<a class="more" href="${l.playlist}" target="_blank" rel="noopener">Oynatma listesi →</a>`:''}
+        </div>
+      </div>
+    </div>`);
+});
+
+const covers = [
+  // ---- DÜETLER ----
+  {t:"Düet", title:"Korkma", with:"Ogün Sanlısoy & Hayko Cepkin", year:"2009",
+   note:"Murathan Mungan'ın 'Söz Vermiş Şarkılar' projesinden.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/83/f3/2f83f3c9-5479-4671-3ac7-7c2a6e65d401/196873018799.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/track/7jZtpQTaO6YwwEAMwMR8ti"},
+  {t:"Düet", title:"Aklım Giderken", with:"Gökçe feat. Hayko Cepkin", year:"",
+   note:"Gökçe'nin '5 Kuruş Yok' albümünden.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music/v4/47/44/b1/4744b136-8c9d-6cdf-6050-1ba88700613c/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/4tRk8jKEQvvgRhFaC1716s"},
+  {t:"Düet", title:"Aşk Kitabı", with:"Nilüfer & Hayko Cepkin", year:"2011",
+   note:"Nilüfer'in '25 Düet' albümünden.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e3/d4/f1/e3d4f104-f545-d819-f7d1-66655d4a0c48/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/6ZZGZY1QxMVLIZ4FrBQoD4"},
+  {t:"Düet", title:"Kelebek", with:"Cem Adrian feat. Hayko Cepkin", year:"2015",
+   note:"Cem Adrian'ın 'Emir' albümünden.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/72/52/387252ff-b8e1-594b-968b-e9bbd6b11504/886449105250.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/6ks7DCE28y5jlvqlfEeEL9"},
+  {t:"Düet", title:"Gamzendeki Çukur", with:"Kubilay Aka feat. Hayko Cepkin", year:"2018",
+   note:"Kubilay Aka'nın single'ı.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ac/f0/5d/acf05d85-8920-7bc1-336d-3681bca78c89/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/15r3PU2pfftm1OfVIan4wg"},
+  {t:"Düet", title:"Azad", with:"Cenk Durmazel & Hayko Cepkin", year:"2018",
+   note:"Cenk Durmazel ile ortak single.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4f/9c/df/4f9cdf4a-46ce-f2bc-4f7f-538a94b56bb1/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/5ki2LND0pDYpp3GXGS7NOy"},
+  {t:"Düet", title:"Tutacağım Ellerini", with:"Cem Adrian & Halil Sezai feat. Hayko Cepkin", year:"2020",
+   note:"Pandemi döneminin duygusal single'ı.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/50/7b/db507b71-d472-154a-b46f-f9682b084cd8/886449294015.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/2S02S7LNofalg9FaXhPXyr"},
+  {t:"Düet", title:"Zahid Bizi Tan Eyleme", with:"Pitch Black Process feat. Hayko Cepkin", year:"2021",
+   note:"Anadolu rock klasiği; Pitch Black Process'in SIR EP'sinde Hayko'lu versiyon.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/be/97/4abe9743-231d-a1fa-d0a6-e800df73daf6/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/track/1u5KGJMuN1Dx0TgB4qIGPE"},
+  {t:"Düet", title:"Destina", with:"Hayko Cepkin & Yeni Türkü", year:"2022",
+   note:"Yeni Türkü'nün 'Zamansız' albümünden.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/05/40/400540c0-ce90-1fa7-7295-ef5f9efd15dc/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/3uvzvgfdjfIfut8WSIodyI"},
+  {t:"Düet", title:"Bütün Kabahat Gecede", with:"Salih Korkut Peker & Hayko Cepkin", year:"2025",
+   note:"Salih Korkut Peker ile ortak single.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/ea/c4/20eac488-c3a5-19c4-2428-ce3519381fb6/199350805424.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/524L1bufOwqunSISj6VVQX"},
+  {t:"İş Birliği", title:"Karantina Günlüğü", with:"Burak Malçok ile ortak albüm", year:"2020",
+   note:"İki efsane isimli iki parçalık ortak albüm.",
+   img:"https://cdn-images.dzcdn.net/images/cover/c31e987f587ea11c03d426590ed1689c/1000x1000-000000-80-0-0.jpg",
+   link:"https://open.spotify.com/album/7nZjTEugHd3pBazK9mok3p"},
+  // ---- COVER'LAR ----
+  {t:"Cover", title:"Yeni Bir Gün", with:"Kurtalan Ekspres · Göğe Selam", year:"2011",
+   note:"Barış Manço'ya ithafen yazılmış şarkı.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/81/7f/80817fc6-82b3-67e6-f553-a40f607c730f/3610152925310.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/7C6nNGdWYnhvncZzRpgKlh"},
+  {t:"Cover", title:"Maden Ocağı", with:"Kurtalan Ekspres · Göğe Selam Vol. 2", year:"2014",
+   note:"Cem Karaca'ya ithafen.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music/v4/00/c8/87/00c88750-2b91-6af2-0b2d-84b8175a1aba/cover.jpg/600x600bb.jpg",
+   link:"https://open.spotify.com/album/1QKlFodyuw2DmOrZeUnkEa"},
+  {t:"Cover", title:"Memleket Hasreti", with:"Ahmet Kaya anısına · ...Bir Eksiğiz", year:"2014",
+   note:"Ahmet Kaya tribute albümünde Hayko yorumu.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2a/08/bb/2a08bbee-9434-6f44-e252-25bfc98e0858/888608619561.jpg/600x600bb.jpg",
+   link:"https://www.youtube.com/watch?v=NAU216XPruA"},
+  {t:"Cover", title:"Ağlarsa Anam Ağlar", with:"Türkü cover'ı · 3 Hürel Şarkıları albümü", year:"",
+   note:"Anadolu türküsü; Hayko'nun kendi yorumu.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/25/bd/e925bd2a-4279-56ba-73bc-c8c29d71a81f/8697415717573_Cover.jpg/600x600bb.jpg",
+   link:"https://www.youtube.com/watch?v=N0FwNmfdQXI"},
+  {t:"Cover", title:"Gökdelenler", with:"Teoman cover'ı · Söz Müzik Teoman albümü", year:"",
+   note:"Teoman şarkısına Hayko yorumu.",
+   img:"https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/c9/7f/74/c97f7461-a558-a98b-a301-98dbe0be14e7/cover.jpg/600x600bb.jpg",
+   link:"https://www.deezer.com/album/6477830"},
+    {t:"Düet", title:"Özgürce Yaşa", with:"Şebnem Ferah, Badem, TNK & Aylin Aslım ile", year:"2011",
+   note:"Özgürlük temalı albümde beş sesin buluştuğu unutulmaz düet.",
+   img:"https://i.scdn.co/image/ab67616d0000b273cab510693a604ebd4133efc7",
+   link:"https://open.spotify.com/track/1qK8P9vwdoTMNKzq7SAopU"},
+  {t:"Düet", title:"Bırak Seveyim Rahat Edeyim", with:"Nazan Öncel cover'ı · Ve Nazan Öncel Şarkıları", year:"2018",
+   note:"Nazan Öncel repertuvarına Hayko yorumu.",
+   img:"https://i.scdn.co/image/ab67616d0000b273638cf33939ef01e4fbfc7d04",
+   link:"https://open.spotify.com/track/6Kk9dpKR4oDEane6bLLm2Q"},
+  {t:"Düet", title:"Deli", with:"Feridun Düzagaç bestesi · İyilik ve Güzellik Spor", year:"2011",
+   note:"İyilik ve Güzellik Spor derleme albümünden.",
+   img:"https://i.scdn.co/image/ab67616d0000b273428495ae0d9116b15faaa649",
+   link:"https://open.spotify.com/track/5RQ2GhIUUf8QKLe3KeOpGe"},
+  {t:"Düet", title:"Ey Hayat", with:"Onur Akın cover'ı · Onurlu Yıllar", year:"2013",
+   note:"Onur Akın şarkılarına saygı albümünden.",
+   img:"https://i.scdn.co/image/ab67616d0000b273d4f52950073500898f867bfd",
+   link:"https://open.spotify.com/track/3hvQYq0J0dVtuDze1ywMB2"},
+  {t:"Düet", title:"Sarhoşum Dünyada", with:"Mahzuni Şerif cover'ı · Mahzuni'ye Saygı", year:"2017",
+   note:"Mahzuni'ye Saygı derlemesinden; derin bir yorum.",
+   img:"https://i.scdn.co/image/ab67616d0000b273603036ecf7d96c953719e066",
+   link:"https://open.spotify.com/track/4b1eaj8MYDV4bMKVTgS8gz"},
+  {t:"Düet", title:"Benimle Uçmak İster Misin?", with:"Türk Yıldızları için şarkı", year:"2017",
+   note:"Akrobasi timi Türk Yıldızları'nın 25. yılı albümünden.",
+   img:"https://i.scdn.co/image/ab67616d0000b2731a0366bd2921183ed2694195",
+   link:"https://open.spotify.com/track/3j15hSrZry2GGBK766bTwa"},
+  {t:"Düet", title:"Körebe", with:"Rapor 2 ile düet · Tam Zamani", year:"",
+   note:"Rapor 2'nin klasik rap şarkısına rock yorumu.",
+   img:"https://i.scdn.co/image/ab67616d0000b27391fc4997bfb497387962b4af",
+   link:"https://open.spotify.com/track/5obZlUkhFLpuYQnQp3p0f5"},
+  {t:"Düet", title:"Çoban Yıldızı", with:"Hayki feat. Hayko Cepkin · OL", year:"2018",
+   note:"Hayki'nin OL albümünde Hayko katkısı.",
+   img:"https://i.scdn.co/image/ab67616d0000b2731b0ec9f63de8bbc5eebebc90",
+   link:"https://open.spotify.com/track/4ExbXuHC5aS8yM98PeGNpP"},
+  {t:"Düet", title:"Çekilin Başımdan", with:"Kırmızı feat. Hayko Cepkin · İsyan", year:"2011",
+   note:"Kırmızı'nın İsyan albümündeki düet; resmi video klibi var.",
+   img:"https://i.ytimg.com/vi/kEXmVy65ps0/hqdefault.jpg",
+   link:"https://www.youtube.com/watch?v=kEXmVy65ps0"},
+  {t:"Düet", title:"Mental Jungle", with:"Anneke van Giersbergen feat. Hayko Cepkin · Drive", year:"2013",
+   note:"Anneke'nin Drive albümünde Hayko vokali.",
+   img:"https://i.scdn.co/image/ab67616d0000b27346327e939d8f3dc510b14d6c",
+   link:"https://open.spotify.com/track/6IPK4gdxTEtIJA6UYjD04n"},
+  {t:"Düet", title:"Ah Bir Ateş Ver", with:"Haluk Levent & Hayko Cepkin · Vasiyet", year:"2021",
+   note:"Haluk Levent'in Vasiyet albümündeki düet; anonim türküye rock yorumu.",
+   img:"https://i.scdn.co/image/ab67616d0000b273ecba1198c8d2c4d6eaee116a",
+   link:"https://open.spotify.com/track/75TRvic6rhghF6EhFBRqCS"},
+  {t:"Düet", title:"Kahpe - Live at Canavar Studios", with:"Demir Demirkan feat. Hayko Cepkin", year:"2023",
+   note:"Demir Demirkan'ın canlı performansında Hayko eşlik ediyor.",
+   img:"https://i.scdn.co/image/ab67616d0000b273fa7e77afbcbb9ec23d7cc610",
+   link:"https://open.spotify.com/track/7GC5cGgz54BCA2eeX8e3F1"},
+  {t:"Cover", title:"Cahil Nadanla", with:"Mazlum Çimen · Benim İçin Söylenenler", year:"2020",
+   note:"Mazlum Çimen tribute albümünde Hayko'nun en sert yorumu.",
+   img:"https://i.scdn.co/image/ab67616d0000b27396d91cf95b0cfa9435062854",
+   link:"https://open.spotify.com/track/0v5foRExxa43lmUeOanIev"},
+  {t:"Düet", title:"Özgürce Yaşa (Solo)", with:"Hayko Cepkin · Özgürce Yaşa albümü", year:"2011",
+   note:"Albümdeki beş sesli versiyonun yanında Hayko'nun solo kaydı.",
+   img:"https://i.scdn.co/image/ab67616d0000b273cab510693a604ebd4133efc7",
+   link:"https://open.spotify.com/track/4NlCqnkrPGScAvdY44k5yW"},
+  {t:"Düet", title:"Aşkın İçimde Yara", with:"Serkan Çağrı & Hayko Cepkin · Tribute to Şükrü Tunar", year:"2009",
+   note:"Şükrü Tunar anısına albümdeki düet.",
+   img:"https://i.scdn.co/image/ab67616d0000b2736aa14bef9ce68890be1d718c",
+   link:"https://open.spotify.com/track/7AgvWOuOkQ3CJ3fcyC89jd"},
+ 
+];
+const coverGrid = document.getElementById('coverGrid');
+const coverToggle = document.getElementById('coverToggle');
+document.getElementById('coverCount').textContent = '(' + covers.length + ')';
+covers.forEach(c=>{
+  coverGrid.insertAdjacentHTML('beforeend', `
+    <a class="screen-card" href="${c.link||('https://open.spotify.com/search/'+(c.q||encodeURIComponent(c.title+' Hayko Cepkin')))}" target="_blank" rel="noopener" title="Spotify'da dinle" style="display:block">
+      ${c.img?`<div class="sc-thumb cc-thumb" data-title="${c.title}"><img src="${c.img}" alt="${c.title}" loading="lazy" decoding="async" onerror="this.closest('.sc-thumb').classList.add('err')"></div>`:''}
+      <span class="tag ${c.t==='Düet'?'duet':c.t==='Cover'?'cover':'stage'}">${c.t}</span>
+      <h3>${c.title}</h3>
+      
+    </a>`);
+});
+coverToggle.addEventListener('click', ()=>{
+  const open = coverGrid.hasAttribute('hidden');
+  if(open){ coverGrid.removeAttribute('hidden'); } else { coverGrid.setAttribute('hidden',''); }
+  coverToggle.classList.toggle('open', open);
+});
+
+
+
+
+
+// Events
+let events = [
+  {type:"tiyatro", d:"14", m:"OCA", y:"2027", wd:"Per", title:"Jekyll & Hyde", sub:"Müzikal",
+   venue:"Merinos AKKM Osmangazi Salonu", city:"Bursa", time:"21:00", price:"₺1.141'den itibaren",
+   q:"Jekyll & Hyde Hayko Cepkin Bursa 14 Ocak",
+   links:{biletix:"https://www.biletix.com/etkinlik/6HYK0/TURKIYE/tr/jekyll-hyde-14-01-2027-bursa",
+          bubilet:"https://www.bubilet.com.tr/bursa/etkinlik/jekyll-hyde"}},
+  {type:"tiyatro", d:"25", m:"OCA", y:"2027", wd:"Pzt", title:"Jekyll & Hyde", sub:"Müzikal",
+   venue:"ATO Congresium Kongre Merkezi", city:"Ankara", time:"21:00", price:"₺1.300'den itibaren",
+   q:"Jekyll & Hyde Hayko Cepkin Ankara Congresium",
+   links:{biletix:"https://www.biletix.com/etkinlik/6HYK1/TURKIYE/tr/jekyll-hyde-25-01-2027-ankara",
+          bubilet:"https://www.bubilet.com.tr/ankara/etkinlik/jekyll-hyde"}},
+  {type:"tiyatro", d:"08", m:"ŞUB", y:"2027", wd:"Pzt", title:"Jekyll & Hyde", sub:"Müzikal",
+   venue:"Zorlu PSM Turkcell Sahnesi", city:"İstanbul", time:"20:30", price:"₺1.350'den itibaren",
+   q:"Jekyll & Hyde Hayko Cepkin Zorlu PSM",
+   links:{biletix:"https://www.biletix.com/etkinlik/6HYK2/TURKIYE/tr/jekyll-hyde-08-02-2027-istanbul",
+          bubilet:"https://www.bubilet.com.tr/istanbul/etkinlik/jekyll-hyde"}}
+];
+
+const evtGrid = document.getElementById('evtGrid');
+let evtTab = 'konser';
+const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => { try{ const x=new URL(u); return (x.protocol==='https:'||x.protocol==='http:')?x.href:null; }catch(e){ return null; } };
+function renderEvts(type){
+  evtTab = type;
+  evtGrid.innerHTML='';
+  let n=0;
+  events.forEach((e,idx)=>{
+    if(!e || typeof e!=='object' || e.type!==type) return;
+    n++;
+    evtGrid.insertAdjacentHTML('beforeend', `
+    <div class="evt-card">
+      <div class="evt-date"><div class="d">${esc(e.d)}</div><div class="m">${esc(e.m)}</div><div class="y">${esc(e.y)} · ${esc(e.wd)}</div></div>
+      <div class="evt-info">
+        <h3>${esc(e.title)} <span style="color:var(--mut);font-weight:600;font-size:.8rem">${esc(e.sub)}</span></h3>
+        <div class="venue">${esc(e.venue)} · ${esc(e.city)}</div>
+        <div class="meta2">${esc(e.time)}</div>
+      </div>
+      <button class="fbtn" data-evt="${idx}">Bilet Al →</button>
+    </div>`);
+  });
+  if(!n){
+    evtGrid.innerHTML = `
+    <div class="evt-empty">
+      <p>Şu an doğrulanmış bir konser tarihi yok — Hayko Cepkin yeni bir turne ya da konser duyurusu yaptığında burada listelenecek.</p>
+      <div class="evt-empty-links">
+        <a href="https://www.biletix.com/artist/40/TURKIYE/en/hayko-cepkin" target="_blank" rel="noopener">Biletix sanatçı sayfası →</a>
+        <a href="https://www.instagram.com/haykocepkin" target="_blank" rel="noopener">Instagram duyuruları →</a>
+      </div>
+    </div>`;
+  }
+}
+renderEvts('konser');
+
+// Etkinlikleri her sayfa yüklenişinde events.json'dan tazele
+async function refreshEvents(){
+  try{
+    const r = await fetch('events.json?ts='+Date.now(),{cache:'no-store'});
+    if(!r.ok) return;
+    const data = await r.json();
+    if(Array.isArray(data)&&data.length){ events=data; renderEvts(evtTab); }
+  }catch(e){}
+}
+refreshEvents();
+window.addEventListener('focus', refreshEvents);
+document.querySelectorAll('.evt-tab').forEach(t=>t.addEventListener('click', ()=>{
+  document.querySelectorAll('.evt-tab').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on');
+  renderEvts(t.dataset.evttab);
+}));
+
+// Event ticket platform chooser
+const evtModal = document.getElementById('evtModal');
+const PLATS = [
+  {k:'biletix', name:'Biletix', dom:'biletix.com', search:'https://www.biletix.com/artist/40/TURKIYE/en/hayko-cepkin'},
+  {k:'bubilet', name:'Bubilet', dom:'bubilet.com.tr', search:'https://www.bubilet.com.tr/sanatci/hayko-cepkin'}
+];
+let curEvt=null;
+function platUrl(p){
+  const raw = curEvt.links && curEvt.links[p.k];
+  const u = raw ? safeUrl(raw) : null;
+  if(u) return {url:u, direct:true};
+  if(p.k==='biletix') return {url:p.search, direct:false, note:'sanatçı sayfası — tüm etkinlikler'};
+  if(p.k==='bubilet') return {url:p.search, direct:false, note:'sanatçı sayfası'};
+  return {url:p.search, direct:false};
+}
+function openEvt(i){
+  curEvt=events[i];
+  if(!curEvt) return;
+  document.getElementById('evtTitle').textContent = curEvt.title+' — '+curEvt.sub;
+  document.getElementById('evtSub').textContent = curEvt.d+' '+curEvt.m+' '+curEvt.y+' · '+curEvt.venue+', '+curEvt.city+' · '+curEvt.time;
+  const box=document.getElementById('evtPlats'); box.innerHTML='';
+  PLATS.forEach(p=>{
+    const r=platUrl(p);
+    box.insertAdjacentHTML('beforeend',
+      `<button class="evt-plat" data-url="${esc(r.url)}"><span><b>${esc(p.name)}</b><br><span style="font-size:.75rem;color:var(--mut)">${esc(r.direct?'etkinlik sayfası':(r.note||p.dom+' — sitede ara'))}</span></span><i>${esc(r.direct?'Bilet Al →':'Siteye Git →')}</i></button>`);
+  });
+  evtModal.classList.add('open');
+}
+function closeEvt(){ evtModal.classList.remove('open'); }
+evtGrid.addEventListener('click', e=>{
+  const b=e.target.closest('[data-evt]');
+  if(b) openEvt(+b.dataset.evt);
+});
+document.getElementById('evtPlats').addEventListener('click', e=>{
+  const b=e.target.closest('[data-url]');
+  const u=b && safeUrl(b.dataset.url);
+  if(u) window.open(u,'_blank','noopener');
+});
+evtModal.addEventListener('click', e=>{ if(e.target===evtModal) closeEvt(); });
+
+// YouTube modal
+const modal = document.getElementById('ytModal');
+const ytFrame = document.getElementById('ytFrame');
+const ytTitle = document.getElementById('ytTitle');
+function openYt(id,title){
+  if(!/^[A-Za-z0-9_-]{11}$/.test(id||'')) return;
+  window.open('https://www.youtube.com/watch?v='+id,'_blank','noopener');
+}
+function closeYt(){
+  modal.classList.remove('open');
+  ytFrame.innerHTML = '';
+}
+document.addEventListener('click', e=>{
+  const b = e.target.closest('[data-yt]');
+  if(b) openYt(b.dataset.yt, b.dataset.title);
+});
+modal.addEventListener('click', e=>{ if(e.target===modal) closeYt(); });
+document.addEventListener('keydown', e=>{
+  if((e.key==='Enter'||e.key===' ') && e.target.matches && e.target.matches('.sc-thumb[data-yt]')){
+    e.preventDefault();
+    openYt(e.target.dataset.yt, e.target.dataset.title);
+  }
+  if(e.key==='Escape'){ closeYt(); closeLb(); closeEvt(); }
+  if(lb.classList.contains('open')){
+    if(e.key==='ArrowLeft') openLb(lbIdx-1);
+    if(e.key==='ArrowRight') openLb(lbIdx+1);
+  }
+});
+
+// Gallery carousel
+const gTrack = document.getElementById('gTrack');
+const gImgs = [...gTrack.querySelectorAll('img')];
+const gCount = document.getElementById('gCount');
+let gi = 0;
+function showG(i){
+  gi = (i + gImgs.length) % gImgs.length;
+  gImgs.forEach((im,k)=>im.classList.toggle('on', k===gi));
+  gCount.textContent = (gi+1) + ' / ' + gImgs.length;
+}
+gImgs.forEach((im,k)=>im.classList.toggle('on', k===0));
+gCount.textContent = '1 / ' + gImgs.length;
+document.getElementById('gPrev').addEventListener('click', ()=>showG(gi-1));
+document.getElementById('gNext').addEventListener('click', ()=>showG(gi+1));
+
+// Lightbox
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+let lbIdx = 0;
+function openLb(i){
+  lbIdx = (i + gImgs.length) % gImgs.length;
+  showG(lbIdx);
+  const img = gImgs[lbIdx];
+  lbImg.src = img.currentSrc || img.src;
+  lbImg.alt = img.alt || '';
+  lbCap.textContent = img.alt ? (lbIdx+1) + ' / ' + gImgs.length + ' — ' + img.alt : '';
+  lb.classList.add('open');
+}
+function closeLb(){
+  lb.classList.remove('open');
+  lbImg.src = '';
+  lbCap.textContent = '';
+}
+document.getElementById('lbPrev').addEventListener('click', ()=>openLb(lbIdx-1));
+document.getElementById('lbNext').addEventListener('click', ()=>openLb(lbIdx+1));
+let gTouchX=null, gSwiped=false;
+const gTrackEl = document.getElementById('gTrack');
+gTrackEl.addEventListener('touchstart', e=>{ gTouchX=e.touches[0].clientX; gSwiped=false; clearInterval(gTimer); },{passive:true});
+gTrackEl.addEventListener('touchend', e=>{
+  if(gTouchX===null) return;
+  const dx=e.changedTouches[0].clientX-gTouchX;
+  if(Math.abs(dx)>40){ gSwiped=true; showG(gi+(dx<0?1:-1)); }
+  gTouchX=null;
+  gTimer = setInterval(()=>showG(gi+1), 6000);
+},{passive:true});
+gTrackEl.addEventListener('click', ()=>{
+  if(gSwiped){ gSwiped=false; return; }
+  openLb(gi);
+});
+lb.addEventListener('click', e=>{ if(e.target===lb || e.target.closest('.modal-x')) closeLb(); });
+
+let gTimer = setInterval(()=>showG(gi+1), 6000);
+document.getElementById('gallery').addEventListener('mouseenter', ()=>clearInterval(gTimer));
+document.getElementById('gallery').addEventListener('mouseleave', ()=>{ gTimer = setInterval(()=>showG(gi+1), 6000); });
+
+// Mobile nav toggle
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', ()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>navLinks.classList.remove('open')));
+
+// Scroll reveal animations
+const revealObs = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      en.target.classList.add('on');
+      revealObs.unobserve(en.target);
+    }
+  });
+},{threshold:.12});
+
+function observeReveals(){
+  document.querySelectorAll('.album-card,.story-card,.screen-card,.legend-card,.award,.sec-head,.about-grid,.timeline').forEach(el=>{
+    if(el.dataset.revealBound) return;
+    el.dataset.revealBound = '1';
+    el.classList.add('reveal');
+    revealObs.observe(el);
+  });
+}
+
+observeReveals();
+
+// Nav active state on scroll
+const links = document.querySelectorAll('.nav-links a');
+const sections = [...links].map(a=>document.querySelector(a.getAttribute('href')));
+window.addEventListener('scroll',()=>{
+  let idx = -1;
+  sections.forEach((s,i)=>{ if(s && s.getBoundingClientRect().top<=120) idx=i; });
+  links.forEach((l,i)=>l.classList.toggle('active',i===idx));
+});
+</script>
+</body>
+</html>
