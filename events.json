@@ -1,0 +1,17 @@
+[
+  {"type":"tiyatro","d":"14","m":"OCA","y":"2027","wd":"Per","title":"Jekyll & Hyde","sub":"Müzikal",
+   "venue":"Merinos AKKM Osmangazi Salonu","city":"Bursa","time":"21:00",
+   "q":"Jekyll & Hyde Hayko Cepkin Bursa 14 Ocak",
+   "links":{"biletix":"https://www.biletix.com/etkinlik/6HYK0/TURKIYE/tr/jekyll-hyde-14-01-2027-bursa",
+            "bubilet":"https://www.bubilet.com.tr/bursa/etkinlik/jekyll-hyde"}},
+  {"type":"tiyatro","d":"25","m":"OCA","y":"2027","wd":"Pzt","title":"Jekyll & Hyde","sub":"Müzikal",
+   "venue":"ATO Congresium Kongre Merkezi","city":"Ankara","time":"21:00",
+   "q":"Jekyll & Hyde Hayko Cepkin Ankara Congresium",
+   "links":{"biletix":"https://www.biletix.com/etkinlik/6HYK1/TURKIYE/tr/jekyll-hyde-25-01-2027-ankara",
+            "bubilet":"https://www.bubilet.com.tr/ankara/etkinlik/jekyll-hyde"}},
+  {"type":"tiyatro","d":"08","m":"ŞUB","y":"2027","wd":"Pzt","title":"Jekyll & Hyde","sub":"Müzikal",
+   "venue":"Zorlu PSM Turkcell Sahnesi","city":"İstanbul","time":"20:30",
+   "q":"Jekyll & Hyde Hayko Cepkin Zorlu PSM",
+   "links":{"biletix":"https://www.biletix.com/etkinlik/6HYK2/TURKIYE/tr/jekyll-hyde-08-02-2027-istanbul",
+            "bubilet":"https://www.bubilet.com.tr/istanbul/etkinlik/jekyll-hyde"}}
+]
